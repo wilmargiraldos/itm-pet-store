@@ -9,6 +9,12 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Sequence
 
+# Variables globales para el número de mascotas disponibles en la tienda
+num_perros = 10
+num_gatos = 8
+num_pajaros = 25
+animales_totales = num_perros + num_gatos + num_pajaros
+
 _BANNER_LINES = (
     "◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘",
     "◘◘◘◘◘◘◘◘◘◘◘◘◘ Bienvenidos a la Tienda  ◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘",
