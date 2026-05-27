@@ -9,6 +9,13 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Sequence
 
+_BANNER_LINES = (
+    "◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘",
+    "◘◘◘◘◘◘◘◘◘◘◘◘◘ Bienvenidos a la Tienda  ◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘",
+    "◘◘◘◘◘◘◘◘◘◘◘◘◘ de Mascotas Coco y Milo. ◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘",
+    "◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘",
+)
+
 
 @dataclass
 class PetStoreApp:
@@ -20,6 +27,12 @@ class PetStoreApp:
 
     argv: Sequence[str] = field(default_factory=tuple)
 
+    def _print_banner(self) -> None:
+        """Mostrar el banner de bienvenida de la aplicación."""
+
+        for line in _BANNER_LINES:
+            print(line)
+
     def run(self) -> int:
         """Ejecutar la aplicación.
 
@@ -27,6 +40,7 @@ class PetStoreApp:
             int: Código de salida del proceso. `0` indica ejecución correcta.
         """
 
+        self._print_banner()
         return 0
 
 
