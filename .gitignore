@@ -1,0 +1,50 @@
+# Simplified .gitignore para este proyecto Python educativo
+# - Incluye las entradas más comunes y evita duplicados o bloques de plantillas
+# - Mantén este archivo simple; añade líneas concretas si necesitas excluir ficheros adicionales
+
+# Byte-compiled Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secret files
+.env
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Test / coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+coverage.xml
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Caches and type checkers
+.mypy_cache/
+.pyre/
+.pytype/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Optional: lockfiles (se recomienda versionar poetry.lock para reproducibilidad)
+# poetry.lock
