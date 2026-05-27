@@ -1,9 +1,10 @@
 [project]
 name = "pet-store"
 version = "0.1.0"
-description = ""
+description = "Aplicación de consola para practicar conceptos básicos de programación."
 authors = [
-    {name = "Wilmar A. Giraldo Sanchez",email = "wilmardvlpr@gmail.com"}
+    {name = "Wilmar A. Giraldo Sánchez",email = "wilmargiraldo214552@correo.itm.edu.co"},
+    {name = "Andrea L. Ospina Pérez",email = "andreaospina1093@correo.itm.edu.co"}
 ]
 readme = "README.md"
 requires-python = ">=3.14"
@@ -11,7 +12,7 @@ dependencies = [
 ]
 
 [project.scripts]
-pet-store = "pet_store.pet_store:main"
+pet-store = "pet_store.cli:main"
 
 [tool.poetry]
 packages = [{include = "pet_store", from = "src"}]
