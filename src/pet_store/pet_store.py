@@ -37,6 +37,30 @@ def mostrar_menu() -> str:
     return input("Ingrese una opción: ").strip()
 
 
+def mostrar_inventario() -> None:
+    """Mostrar el inventario actual de animales disponibles."""
+
+    print()
+    print("Inventario actual de la tienda:")
+    print(f"- Perros: {num_perros}")
+    print(f"- Gatos: {num_gatos}")
+    print(f"- Pájaros: {num_pajaros}")
+    print(f"- Total de animales: {animales_totales}")
+
+
+def procesar_opcion_menu(opcion: str) -> None:
+    """Ejecutar la acción asociada a la opción seleccionada por el usuario."""
+
+    if opcion == "1":
+        mostrar_inventario()
+    elif opcion in {"2", "3"}:
+        print("Funcionalidad pendiente de implementación.")
+    elif opcion == "4":
+        print("Saliendo del programa.")
+    else:
+        print("Opción no válida.")
+
+
 @dataclass
 class PetStoreApp:
     """Aplicación Pet Store.
@@ -76,7 +100,8 @@ class PetStoreApp:
 
         self._print_banner()
         self._request_user_name()
-        mostrar_menu()
+        opcion = mostrar_menu()
+        procesar_opcion_menu(opcion)
         return 0
 
 

@@ -47,3 +47,8 @@
 
 **Estado:**
    - Implementa un menu de opciones.
+
+## v 0.1.9:
+
+**Estado:**
+   - Implementa una función que muestra el inventario actual.
