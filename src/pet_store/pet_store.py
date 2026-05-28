@@ -14,6 +14,7 @@ num_perros = 10
 num_gatos = 8
 num_pajaros = 25
 animales_totales = num_perros + num_gatos + num_pajaros
+Compras = []
 
 _BANNER_LINES = (
     "◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘",

@@ -37,3 +37,8 @@
 
 **Estado:**
    - Imprime un saludo al usuario.
+
+## v 0.1.7:
+
+**Estado:**
+   - Crea una nueva lista, preparada para almacenar las compras.
