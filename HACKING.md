@@ -251,3 +251,10 @@ Implementa un control para la compra, en donde se impide adicionar mas de un ani
 
 Implementa la adición de fecha de compra, para ello, hace uso de la biblioteca datetime.
 Esto finaliza el proceso de compra, actualizando el objeto Compras con un listado de todas las mascotas.
+
+## Paso 14:
+
+Implementa la función para ver el historial de ventas.
+Modifica el formato de fecha previamente adicionada, para que se ajuste mejor al formato esperado (YYYY-MM-DD HH:MM:SS)
+Asocia el menu con esta nueva funcionalidad.
+

@@ -75,3 +75,8 @@
    - Continúa la implementación de la funcionalidad "Comprar Animal".
    - Adiciona la fecha de compra.
    - Llena el objeto Compras, con el listado de las mascotas adquiridas, el usuario y la fecha de compra.
+
+## v 0.1.14:
+
+**Estado:**
+   - Implementa la función para ver el historico de ventas.

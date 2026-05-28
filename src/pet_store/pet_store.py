@@ -6,7 +6,7 @@ mezclar la lógica del dominio con responsabilidades de consola.
 
 from __future__ import annotations
 
-from datetime import date
+from datetime import datetime
 from dataclasses import dataclass, field
 from typing import Sequence
 
@@ -109,9 +109,17 @@ def comprar_animal(nombre_completo: str) -> None:
 
         print("Entrada no válida. Escriba F para terminar, o V para ver el carrito")
 
-    fecha_actual = date.today().isoformat()
+    fecha_actual = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     for mascota in Carrito:
         Compras.append((nombre_completo, mascota, fecha_actual))
+
+
+def mostrar_compras() -> None:
+    """Mostrar el listado de compras realizadas."""
+
+    print("***LISTA DE COMPRAS REALIZADAS***")
+    for compra in Compras:
+        print(f"  {compra[0]}  compró {compra[1]}  en {compra[2]}")
 
 
 def procesar_opcion_menu(opcion: str, nombre_completo: str) -> None:
@@ -122,7 +130,7 @@ def procesar_opcion_menu(opcion: str, nombre_completo: str) -> None:
     elif opcion == "2":
         comprar_animal(nombre_completo)
     elif opcion == "3":
-        print("Funcionalidad pendiente de implementación.")
+        mostrar_compras()
     elif opcion == "4":
         print("Saliendo del programa.")
     else:
