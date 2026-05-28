@@ -29,15 +29,29 @@ class PetStoreApp:
 
     Attributes:
         argv: Argumentos de línea de comandos recibidos por la aplicación.
+        nombre: Nombres ingresados por el usuario.
+        apellido: Apellidos ingresados por el usuario.
     """
 
     argv: Sequence[str] = field(default_factory=tuple)
+    nombre: str = ""
+    apellido: str = ""
 
     def _print_banner(self) -> None:
         """Mostrar el banner de bienvenida de la aplicación."""
 
         for line in _BANNER_LINES:
             print(line)
+
+    def _request_user_name(self) -> None:
+        """Solicitar al usuario sus nombres y apellidos por separado."""
+
+        self.nombre = input("Ingrese sus nombres: ").strip()
+        self.apellido = input("Ingrese sus apellidos: ").strip()
+
+        nombre_completo = f"{self.nombre} {self.apellido}".strip()
+        if nombre_completo:
+            print(f"Hola, {nombre_completo}")
 
     def run(self) -> int:
         """Ejecutar la aplicación.
@@ -47,6 +61,7 @@ class PetStoreApp:
         """
 
         self._print_banner()
+        self._request_user_name()
         return 0
 
 

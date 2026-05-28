@@ -7,3 +7,7 @@ En este paso se declaran tres variables numéricas (enteros), que servirán para
 ## Paso 3:
 
 En este paso se declaran una variable de tipo acumulador / sumador, contabiliza la cantidad total de mascotas disponibles.
+
+## Paso 4:
+
+En este paso se hace uso de la función `input()` de Python para obtener datos desde la entrada (el nombre del usuario).

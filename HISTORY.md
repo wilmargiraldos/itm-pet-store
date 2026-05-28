@@ -21,3 +21,9 @@
 
 **Estado:**
    - Adiciona variables que almacenan la cantidad de mascotas disponbibles
+
+## v 0.1.4:
+
+**Estado:**
+   - Implementa funciones de solicitud de datos al usuario
+      - Solicita nombres y apellidos
