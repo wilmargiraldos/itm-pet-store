@@ -246,3 +246,8 @@ Salida:
 ## Paso 12:
 
 Implementa un control para la compra, en donde se impide adicionar mas de un animal por especie.
+
+## Paso 13:
+
+Implementa la adición de fecha de compra, para ello, hace uso de la biblioteca datetime.
+Esto finaliza el proceso de compra, actualizando el objeto Compras con un listado de todas las mascotas.

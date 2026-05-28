@@ -68,3 +68,10 @@
 **Estado:**
    - Continúa la implementación de la funcionalidad "Comprar Animal". (WIP)
    - Implementa control de cantidad de animales por especie que se pueden comprar.
+
+## v 0.1.13:
+
+**Estado:**
+   - Continúa la implementación de la funcionalidad "Comprar Animal".
+   - Adiciona la fecha de compra.
+   - Llena el objeto Compras, con el listado de las mascotas adquiridas, el usuario y la fecha de compra.

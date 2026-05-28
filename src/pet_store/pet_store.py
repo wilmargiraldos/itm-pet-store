@@ -6,6 +6,7 @@ mezclar la lógica del dominio con responsabilidades de consola.
 
 from __future__ import annotations
 
+from datetime import date
 from dataclasses import dataclass, field
 from typing import Sequence
 
@@ -14,7 +15,7 @@ num_perros = 10
 num_gatos = 8
 num_pajaros = 25
 animales_totales = num_perros + num_gatos + num_pajaros
-Compras: list[str] = []
+Compras: list[tuple[str, str, str]] = []
 Carrito: list[str] = []
 
 _BANNER_LINES = (
@@ -77,7 +78,7 @@ def _normalizar_especie(animal: str) -> str:
     return animal
 
 
-def comprar_animal() -> None:
+def comprar_animal(nombre_completo: str) -> None:
     """Solicitar animales para compra y permitir ver o terminar el carrito."""
 
     while True:
@@ -108,14 +109,18 @@ def comprar_animal() -> None:
 
         print("Entrada no válida. Escriba F para terminar, o V para ver el carrito")
 
+    fecha_actual = date.today().isoformat()
+    for mascota in Carrito:
+        Compras.append((nombre_completo, mascota, fecha_actual))
 
-def procesar_opcion_menu(opcion: str) -> None:
+
+def procesar_opcion_menu(opcion: str, nombre_completo: str) -> None:
     """Ejecutar la acción asociada a la opción seleccionada por el usuario."""
 
     if opcion == "1":
         mostrar_inventario()
     elif opcion == "2":
-        comprar_animal()
+        comprar_animal(nombre_completo)
     elif opcion == "3":
         print("Funcionalidad pendiente de implementación.")
     elif opcion == "4":
@@ -163,8 +168,9 @@ class PetStoreApp:
 
         self._print_banner()
         self._request_user_name()
+        nombre_completo = f"{self.nombre} {self.apellido}".strip()
         opcion = mostrar_menu()
-        procesar_opcion_menu(opcion)
+        procesar_opcion_menu(opcion, nombre_completo)
         return 0
 
 
