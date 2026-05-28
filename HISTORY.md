@@ -27,3 +27,8 @@
 **Estado:**
    - Implementa funciones de solicitud de datos al usuario
       - Solicita nombres y apellidos
+
+## v 0.1.5:
+
+**Estado:**
+   - Concatena los datos obtenidos para las variables que almacenan nombres y apellidos
