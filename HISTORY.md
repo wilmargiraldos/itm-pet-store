@@ -52,3 +52,8 @@
 
 **Estado:**
    - Implementa una función que muestra el inventario actual.
+
+## v 0.1.10:
+
+**Estado:**
+   - Inicia la implementación de la funcionalidad "Comprar Animal". (WIP)

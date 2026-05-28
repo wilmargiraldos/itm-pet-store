@@ -154,7 +154,11 @@ En este paso, se define una nueva función que mostrará el menú principal de l
 - Más facilidad para crecer: si después el menú se reutiliza o se cambia, no obliga a modificar la clase principal.
 - Más simple de probar y leer: una función independiente es más fácil de ubicar y mantener cuando todavía no hay lógica real detrás de cada opción.
 
-## Paso 8:
+## Paso 9:
 
 Se implementa la funcionalidad de mostrar inventario, creando una nueva función para ello.
 La opción 1 ya muestra el inventario actual usando num_perros, num_gatos, num_pajaros y animales_totales. Las opciones 2 y 3 siguen como pendientes, y la 4 solo informa salida, sin sumar lógica de negocio todavía.
+
+## Paso 10:
+
+Se implementa la funcionalidad de comprar animal (WIP). Por ahora se limita unicamente a crear una lista vacia llamada "Carrito"

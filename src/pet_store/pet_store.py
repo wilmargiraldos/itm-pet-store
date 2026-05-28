@@ -15,6 +15,7 @@ num_gatos = 8
 num_pajaros = 25
 animales_totales = num_perros + num_gatos + num_pajaros
 Compras = []
+Carrito = []
 
 _BANNER_LINES = (
     "◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘",
@@ -48,12 +49,20 @@ def mostrar_inventario() -> None:
     print(f"- Total de animales: {animales_totales}")
 
 
+def comprar_animal() -> None:
+    """Punto de entrada inicial para la funcionalidad de compra de animales."""
+
+    return None
+
+
 def procesar_opcion_menu(opcion: str) -> None:
     """Ejecutar la acción asociada a la opción seleccionada por el usuario."""
 
     if opcion == "1":
         mostrar_inventario()
-    elif opcion in {"2", "3"}:
+    elif opcion == "2":
+        comprar_animal()
+    elif opcion == "3":
         print("Funcionalidad pendiente de implementación.")
     elif opcion == "4":
         print("Saliendo del programa.")
