@@ -129,6 +129,10 @@ pet-store/
 
 Este proyecto está pensado para crecer con el tiempo. En esta etapa solo incluye la base para ejecutar la aplicación desde consola y dejar preparado el punto de entrada para funcionalidad futura.
 
+## Licencia
+
+Este proyecto está distribuido bajo la licencia [MIT](LICENSE).
+
 ### Salida de `--version` / `-v`
 
 La aplicación soporta las banderas `--version` y `-v` para mostrar metadatos del proyecto leídos desde `pyproject.toml`. Ejemplo de salida:
