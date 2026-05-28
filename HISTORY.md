@@ -32,3 +32,8 @@
 
 **Estado:**
    - Concatena los datos obtenidos para las variables que almacenan nombres y apellidos
+
+## v 0.1.6:
+
+**Estado:**
+   - Imprime un saludo al usuario.

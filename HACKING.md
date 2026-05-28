@@ -45,3 +45,8 @@ En este paso se hace uso del concepto "CONCATENAR", en Python existen muchas for
    La salida esperada es "Hola Mundo"
 
    Adicional a esto, Python cuenta con muchas formas adicionales de realizar la concatenación, cada una con sus ventajas y desventajas.
+
+## Paso 6:
+
+Nada importante que comentar en este paso
+

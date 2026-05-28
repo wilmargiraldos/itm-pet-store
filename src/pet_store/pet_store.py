@@ -51,7 +51,7 @@ class PetStoreApp:
 
         nombre_completo = f"{self.nombre} {self.apellido}".strip()
         if nombre_completo:
-            print(f"Hola, {nombre_completo}")
+            print(f"Gracias por visitar la tienda de mascotas Coco y Milo, Bienvenido(a): {nombre_completo}")
 
     def run(self) -> int:
         """Ejecutar la aplicación.
