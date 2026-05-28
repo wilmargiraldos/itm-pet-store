@@ -57,3 +57,8 @@
 
 **Estado:**
    - Inicia la implementación de la funcionalidad "Comprar Animal". (WIP)
+
+## v 0.1.11:
+
+**Estado:**
+   - Continúa la implementación de la funcionalidad "Comprar Animal". (WIP)

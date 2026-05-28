@@ -162,3 +162,83 @@ La opción 1 ya muestra el inventario actual usando num_perros, num_gatos, num_p
 ## Paso 10:
 
 Se implementa la funcionalidad de comprar animal (WIP). Por ahora se limita unicamente a crear una lista vacia llamada "Carrito"
+
+## Paso 11:
+
+Continúa la implementación de la funcionalidad de comprar animal (WIP).
+
+Conceptos utilizados:
+
+- Loops infinitos: Hace uso de un bucle while para solicitar al usuario que elija un animal para comprar. (Solo podrá incluir uno por especie).
+- Lectura y validación de entrada de usuario: Ingresar 'F', finaliza la ejecución de esta funcionalidad (rompe el bucle). Ingresar 'V', visualiza el contenido actual del carrito de compras.
+- Uso de break y continue
+
+🟩 break — salir del bucle inmediatamente
+
+✔ ¿Qué hace?
+
+**break** detiene por completo la ejecución del bucle en el que se encuentra.
+No importa si la condición del while sigue siendo verdadera o si el for tiene más elementos: el bucle termina en ese instante.
+
+✔ ¿Para qué sirve?
+
+- Para salir temprano cuando ya encontraste lo que buscabas.
+- Para evitar trabajo innecesario.
+- Para manejar condiciones excepcionales dentro de un bucle.
+- Para controlar bucles while True (muy común en menús e interacción con el usuario).
+
+✔ Ejemplo simple
+
+```{python}
+i = 1
+while i <= 10:
+    if i == 5:
+        break   # Salimos del bucle cuando i es 5
+    print(i)
+    i += 1
+```
+
+Salida:
+
+```{powershell}
+1
+2
+3
+4
+```
+
+🟦 continue — saltar a la siguiente iteración
+
+✔ ¿Qué hace?
+
+**continue** no termina el bucle, sino que salta el resto del código dentro del bucle y pasa directamente a la siguiente iteración.
+
+✔ ¿Para qué sirve?
+
+- Para ignorar casos específicos.
+- Para evitar anidar muchos if.
+- Para limpiar la lógica del bucle.
+- Para validar datos antes de procesarlos.
+
+✔ Ejemplo simple
+
+```{python}
+i = 1
+while i <= 10:
+    if i % 2 == 0:
+        i += 1
+        continue   # Saltamos los pares
+    print(i)
+    i += 1
+```
+
+Salida:
+
+```{powershell}
+1
+3
+5
+7
+9
+
+```

@@ -14,8 +14,8 @@ num_perros = 10
 num_gatos = 8
 num_pajaros = 25
 animales_totales = num_perros + num_gatos + num_pajaros
-Compras = []
-Carrito = []
+Compras: list[str] = []
+Carrito: list[str] = []
 
 _BANNER_LINES = (
     "◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘◘",
@@ -49,10 +49,41 @@ def mostrar_inventario() -> None:
     print(f"- Total de animales: {animales_totales}")
 
 
-def comprar_animal() -> None:
-    """Punto de entrada inicial para la funcionalidad de compra de animales."""
+def mostrar_carrito() -> None:
+    """Mostrar el contenido actual del carrito de compras."""
 
-    return None
+    print()
+    print("Carrito actual:")
+    if not Carrito:
+        print("- El carrito está vacío.")
+        return
+
+    for item in Carrito:
+        print(f"- {item}")
+
+
+def comprar_animal() -> None:
+    """Solicitar animales para compra y permitir ver o terminar el carrito."""
+
+    while True:
+        print()
+        print("Escriba F para terminar, o V para ver el carrito")
+        animal = input("¿Qué animal desea comprar en la tienda? (Sólo puede incluir uno de cada especie) ").strip().lower()
+
+        if animal in {"f", "v"}:
+            if animal == "f":
+                break
+
+            mostrar_carrito()
+            continue
+
+        if animal in {"perro", "gato", "pajaro", "pájaro"}:
+            Carrito.append(animal)
+            print(f"{animal.capitalize()} agregado al carrito.")
+            print('Escriba F para terminar, o V para ver el carrito')
+            continue
+
+        print("Entrada no válida. Escriba F para terminar, o V para ver el carrito")
 
 
 def procesar_opcion_menu(opcion: str) -> None:
