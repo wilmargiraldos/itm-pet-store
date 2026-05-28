@@ -258,3 +258,6 @@ Implementa la función para ver el historial de ventas.
 Modifica el formato de fecha previamente adicionada, para que se ajuste mejor al formato esperado (YYYY-MM-DD HH:MM:SS)
 Asocia el menu con esta nueva funcionalidad.
 
+## Paso 15:
+
+Modifica el menú previamente diseñado, para que tenga en cuenta las condiciones de salidad y se ejecute dentro de un bucle.

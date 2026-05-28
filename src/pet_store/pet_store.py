@@ -122,19 +122,28 @@ def mostrar_compras() -> None:
         print(f"  {compra[0]}  compró {compra[1]}  en {compra[2]}")
 
 
-def procesar_opcion_menu(opcion: str, nombre_completo: str) -> None:
-    """Ejecutar la acción asociada a la opción seleccionada por el usuario."""
+def procesar_opcion_menu(opcion: str, nombre_completo: str) -> bool:
+    """Ejecutar la acción asociada a la opción seleccionada por el usuario.
+
+    Returns:
+        bool: `True` si la aplicación debe salir, `False` en caso contrario.
+    """
 
     if opcion == "1":
         mostrar_inventario()
+        return False
     elif opcion == "2":
         comprar_animal(nombre_completo)
+        return False
     elif opcion == "3":
         mostrar_compras()
+        return False
     elif opcion == "4":
         print("Saliendo del programa.")
+        return True
     else:
         print("Opción no válida.")
+        return False
 
 
 @dataclass
@@ -177,8 +186,10 @@ class PetStoreApp:
         self._print_banner()
         self._request_user_name()
         nombre_completo = f"{self.nombre} {self.apellido}".strip()
-        opcion = mostrar_menu()
-        procesar_opcion_menu(opcion, nombre_completo)
+        while True:
+            opcion = mostrar_menu()
+            if procesar_opcion_menu(opcion, nombre_completo):
+                break
         return 0
 
 

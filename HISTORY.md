@@ -80,3 +80,9 @@
 
 **Estado:**
    - Implementa la función para ver el historico de ventas.
+
+## v 0.1.15:
+
+**Estado:**
+   - Implementa el menú dentro de un bucle.
+   - Considera las condiciones de salida de la aplicación.
