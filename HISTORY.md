@@ -62,3 +62,9 @@
 
 **Estado:**
    - Continúa la implementación de la funcionalidad "Comprar Animal". (WIP)
+
+## v 0.1.12:
+
+**Estado:**
+   - Continúa la implementación de la funcionalidad "Comprar Animal". (WIP)
+   - Implementa control de cantidad de animales por especie que se pueden comprar.

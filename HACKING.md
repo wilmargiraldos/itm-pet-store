@@ -242,3 +242,7 @@ Salida:
 9
 
 ```
+
+## Paso 12:
+
+Implementa un control para la compra, en donde se impide adicionar mas de un animal por especie.

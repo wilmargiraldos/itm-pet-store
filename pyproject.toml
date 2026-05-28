@@ -1,6 +1,6 @@
 [project]
 name = "pet-store"
-version = "0.1.11"
+version = "0.1.12"
 description = "Aplicación de consola para practicar conceptos básicos de programación."
 authors = [
     {name = "Wilmar A. Giraldo Sánchez",email = "wilmargiraldo214552@correo.itm.edu.co"},

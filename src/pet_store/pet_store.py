@@ -52,14 +52,29 @@ def mostrar_inventario() -> None:
 def mostrar_carrito() -> None:
     """Mostrar el contenido actual del carrito de compras."""
 
+    mostrar_carrito_con_sangria()
+
+
+def mostrar_carrito_con_sangria() -> None:
+    """Mostrar el contenido actual del carrito con una sangría simple."""
+
     print()
-    print("Carrito actual:")
+    print("El contenido de tu carrito es:")
     if not Carrito:
-        print("- El carrito está vacío.")
+        print("  - El carrito está vacío.")
         return
 
     for item in Carrito:
-        print(f"- {item}")
+        print(f"  - {item}")
+
+
+def _normalizar_especie(animal: str) -> str:
+    """Convertir la especie ingresada a una forma canónica."""
+
+    if animal == "pájaro":
+        return "pajaro"
+
+    return animal
 
 
 def comprar_animal() -> None:
@@ -72,15 +87,23 @@ def comprar_animal() -> None:
 
         if animal in {"f", "v"}:
             if animal == "f":
+                mostrar_carrito_con_sangria()
                 break
 
             mostrar_carrito()
             continue
 
         if animal in {"perro", "gato", "pajaro", "pájaro"}:
-            Carrito.append(animal)
-            print(f"{animal.capitalize()} agregado al carrito.")
-            print('Escriba F para terminar, o V para ver el carrito')
+            especie = _normalizar_especie(animal)
+
+            if especie in Carrito:
+                print("Ese animal ya se encuentra en tu carrito de compras")
+                mostrar_carrito_con_sangria()
+                continue
+
+            Carrito.append(especie)
+            print(f"{especie.capitalize()} agregado al carrito.")
+            print("Escriba F para terminar, o V para ver el carrito")
             continue
 
         print("Entrada no válida. Escriba F para terminar, o V para ver el carrito")
