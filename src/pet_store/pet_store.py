@@ -24,6 +24,19 @@ _BANNER_LINES = (
 )
 
 
+def mostrar_menu() -> str:
+    """Mostrar el menú básico de opciones y devolver la selección del usuario."""
+
+    print()
+    print("======================================================================")
+    print(" Seleccione la opción que deseas ")
+    print(" 1: Conocer cuántos animales tiene la tienda")
+    print(" 2: Comprar un animal")
+    print(" 3: Mostrar compras")
+    print(" 4: Salir del programa")
+    return input("Ingrese una opción: ").strip()
+
+
 @dataclass
 class PetStoreApp:
     """Aplicación Pet Store.
@@ -63,6 +76,7 @@ class PetStoreApp:
 
         self._print_banner()
         self._request_user_name()
+        mostrar_menu()
         return 0
 
 

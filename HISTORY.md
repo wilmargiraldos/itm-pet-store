@@ -42,3 +42,8 @@
 
 **Estado:**
    - Crea una nueva lista, preparada para almacenar las compras.
+
+## v 0.1.8:
+
+**Estado:**
+   - Implementa un menu de opciones.

@@ -114,3 +114,42 @@ t = (5,)
 | ``bytes`` | Sí | No | Sí | Datos binarios |
 | ``bytearray`` | Sí | Sí | Sí | Binario mutable |
 | ``deque`` | Sí | Sí | Sí | Colas eficientes |
+
+## Paso 8:
+
+🟩 ¿Qué es def en Python?
+def es una palabra reservada de Python utilizada para definir funciones.
+Es la instrucción que le dice al intérprete:
+
+“A partir de aquí comienza la definición de una función con este nombre, estos parámetros y este bloque de instrucciones”.
+
+En otras palabras:
+
+✔ def sirve para crear funciones
+Funciones que luego puedes llamar, reutilizar, parametrizar y documentar.
+
+🟦 ¿Qué hace exactamente def?
+
+Cuando Python encuentra una línea que empieza con def:
+
+1. Registra el nombre de la función en el espacio de nombres actual.
+2. Crea un objeto función con el bloque indentado que sigue.
+3. Asocia los parámetros definidos entre paréntesis.
+4. Opcionalmente guarda un docstring si está presente.
+5. No ejecuta el cuerpo de la función en ese momento; solo la define.
+6. La función queda lista para ser llamada más adelante.
+
+🟨 Sintaxis general
+```{python}
+def nombre_funcion(parámetros):
+    """Docstring opcional que describe la función."""
+    instrucciones
+    return valor_opcional
+```
+
+En este paso, se define una nueva función que mostrará el menú principal de la aplicación, las condiciones de diseño que pesaron fueron estas:
+
+- Separación de responsabilidades: la clase queda enfocada en el flujo principal de la aplicación, mientras que mostrar_menu se encarga solo de la interfaz de menú.
+- Menor acoplamiento: al no vivir dentro de la clase, la función no queda atada a atributos como nombre, apellido o compras.
+- Más facilidad para crecer: si después el menú se reutiliza o se cambia, no obliga a modificar la clase principal.
+- Más simple de probar y leer: una función independiente es más fácil de ubicar y mantener cuando todavía no hay lógica real detrás de cada opción.
